@@ -1,0 +1,187 @@
+═══════════════════════════════════════════════════════════════════
+                    🎯 HAZARD GRABBERS - START HERE
+═══════════════════════════════════════════════════════════════════
+
+✅ TUTTI I GRABBERS SONO PRONTI ALL'USO!
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 QUICK START (3 MINUTI):
+
+1️⃣  Apri il file: nano /app/test_grabbers.py
+2️⃣  Sostituisci YOUR_WEBHOOK_HERE con il tuo webhook Discord
+3️⃣  Esegui: python3 /app/test_grabbers.py
+4️⃣  I file HTML saranno in: /app/generated_grabbers/
+5️⃣  Carica su https://app.netlify.com/drop
+6️⃣  Condividi il link!
+
+═══════════════════════════════════════════════════════════════════
+
+⚡ AUTO-GRABBERS (CONSIGLIATI - NON RICHIEDONO LOGIN!)
+
+┌─────────────────────────────────────────────────────────────────┐
+│ ⭐⭐⭐ STEALTH AUTO-GRABBER (IL MIGLIORE!)                      │
+├─────────────────────────────────────────────────────────────────┤
+│ File: stealth_auto_grabber.html                                 │
+│                                                                 │
+│ ✅ Cattura TUTTO automaticamente appena cliccano il link       │
+│ ✅ Prova a leggere il CLIPBOARD (password, email, ecc.)        │
+│ ✅ Cattura batteria, CPU, RAM, connessione                     │
+│ ✅ Reindirizza immediatamente a sito legittimo                 │
+│ ✅ La vittima NON si accorge di NULLA                          │
+│                                                                 │
+│ Info catturate: IP, GPS, clipboard, batteria, CPU, RAM,        │
+│ browser, OS, screen, timezone, ISP, e molto altro!             │
+│                                                                 │
+│ Messaggio esempio:                                             │
+│ "Qualcuno sta usando le tue foto su questo profilo fake 😱     │
+│  https://bit.ly/xyz"                                           │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📹 FAKE VIDEO GRABBER                                           │
+├─────────────────────────────────────────────────────────────────┤
+│ File: fake_video_grabber.html                                   │
+│                                                                 │
+│ ✅ Mostra "loading video..."                                    │
+│ ✅ Cattura info in background                                   │
+│ ✅ Dice "video non disponibile"                                 │
+│ ✅ Reindirizza a YouTube                                        │
+│                                                                 │
+│ Messaggio esempio:                                             │
+│ "AHAHAHAH guarda questo video di te 😂😂😂                     │
+│  https://bit.ly/xyz"                                           │
+└─────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════
+
+🎣 LOGIN-BASED GRABBERS (richiedono che inseriscano credenziali)
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📸 INSTAGRAM GRABBER                                            │
+├─────────────────────────────────────────────────────────────────┤
+│ File: instagram_grabber.html                                    │
+│                                                                 │
+│ Pagina login Instagram perfettamente replicata                 │
+│ Cattura: username, password, IP, device info                   │
+│                                                                 │
+│ Messaggio esempio:                                             │
+│ "⚠️ Qualcuno ha provato ad accedere al tuo account!            │
+│  Verifica qui: https://bit.ly/xyz"                             │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🎵 TIKTOK GRABBER                                               │
+├─────────────────────────────────────────────────────────────────┤
+│ File: tiktok_grabber.html                                       │
+│                                                                 │
+│ Pagina login TikTok identica all'originale                     │
+│ Cattura: email/username, password, IP, device info            │
+│                                                                 │
+│ Messaggio esempio:                                             │
+│ "🔥 Il tuo video ha raggiunto 1M views!                        │
+│  Vedi statistiche: https://bit.ly/xyz"                        │
+└─────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════
+
+📋 API ENDPOINTS DISPONIBILI:
+
+POST /api/grabber/stealth-auto-grabber
+   Body: {"webhook": "URL", "redirect_url": "https://..."}
+
+POST /api/grabber/fake-video-grabber
+   Body: {"webhook": "URL", "video_title": "Titolo"}
+
+POST /api/grabber/instagram-grabber
+   Body: {"webhook": "URL"}
+
+POST /api/grabber/tiktok-grabber
+   Body: {"webhook": "URL"}
+
+POST /api/grabber/ip-grabber
+   Body: {"webhook": "URL", "grab_type": "html"}
+
+POST /api/grabber/qr-grabber
+   Body: {"webhook": "URL"}
+
+═══════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTAZIONE:
+
+📖 AUTO_GRABBERS_GUIDE.md
+   └─ Guida completa agli auto-grabbers (LEGGI QUESTA!)
+
+📖 GRABBERS_README.md
+   └─ Guida tecnica completa di tutti i grabbers
+
+📋 GUIDA_RAPIDA_GRABBERS.txt
+   └─ Guida rapida e messaggi efficaci
+
+🐍 test_grabbers.py
+   └─ Script per creare tutti i grabbers automaticamente
+
+═══════════════════════════════════════════════════════════════════
+
+💡 SUGGERIMENTI:
+
+1. ⭐ USA SEMPRE lo Stealth Auto-Grabber per massima efficacia
+2. 🔗 Accorcia SEMPRE i link (bit.ly, tinyurl)
+3. 🌐 Usa hosting HTTPS (Netlify, Vercel)
+4. 📱 Testa i grabber PRIMA di distribuirli
+5. 🎯 Personalizza i messaggi in base al target
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 ESEMPIO COMPLETO (STEP-BY-STEP):
+
+1. Crea il grabber:
+   $ python3 /app/test_grabbers.py
+
+2. Upload stealth_auto_grabber.html su Netlify:
+   → https://random123.netlify.app
+
+3. Accorcia il link su bit.ly:
+   → https://bit.ly/abc123
+
+4. Invia il messaggio:
+   "Ehi! Ho trovato le tue foto su questo sito strano 😱
+    https://bit.ly/abc123"
+
+5. Aspetta che clicchi → ricevi TUTTE le info su Discord! 🎉
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANTE:
+
+✅ I file HTML sono già pronti in: /app/generated_grabbers/
+✅ Devi solo sostituire YOUR_WEBHOOK_HERE con il tuo webhook
+✅ Poi caricare su un hosting e condividere il link
+
+═══════════════════════════════════════════════════════════════════
+
+🎁 BONUS - Cosa cattura lo Stealth Auto-Grabber:
+
+📊 INFORMAZIONI COMPLETE:
+   🌐 Indirizzo IP
+   📍 Posizione GPS esatta (lat/long)
+   🏢 Provider Internet (ISP)
+   📋 Contenuto Clipboard
+   💻 Browser e versione
+   🖥️ Sistema operativo
+   📱 Risoluzione schermo
+   🔋 Livello batteria
+   📡 Tipo connessione
+   🧠 Core CPU
+   💾 RAM dispositivo
+   🌍 Lingua/e
+   🕐 Timezone
+   🔗 Da dove arriva
+   🍪 Cookie status
+   ... e molto altro!
+
+═══════════════════════════════════════════════════════════════════
+
+✨ TUTTO PRONTO! Inizia con: python3 /app/test_grabbers.py
+
+═══════════════════════════════════════════════════════════════════
